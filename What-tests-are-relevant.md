@@ -1,1 +1,1 @@
-![Testsystems (2)](https://github.com/choderalab/auditorium/assets/31651017/4636d17d-09d2-40dc-ac46-35412f07f257)
+![Testsystems](https://github.com/choderalab/auditorium/assets/31651017/20dbea2c-02f9-4c4b-bd40-3859a5dea68c)
